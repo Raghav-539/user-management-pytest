@@ -1,0 +1,1 @@
+[32mINFO    [0m common.loggers:test_create_users.py:15 Creating user with: {'username': 'user_5418', 'email': 'user_5418@example.com', 'password': '123456'}

@@ -1,0 +1,2 @@
+[32mINFO    [0m common.loggers:conftest.py:13 Creating user fixture: {'username': 'user_673', 'email': 'user_673@example.com', 'password': '123456'}
+[32mINFO    [0m common.loggers:conftest.py:17 User created for fixture: {'id': 1, 'username': 'test'}

@@ -1,0 +1,2 @@
+2025-10-18 15:16:09,588 - INFO - Fetching user with ID from fixture: 1
+2025-10-18 15:16:10,371 - INFO - User fetched successfully: {'id': 1, 'username': 'test', 'email': 't@x.com'}

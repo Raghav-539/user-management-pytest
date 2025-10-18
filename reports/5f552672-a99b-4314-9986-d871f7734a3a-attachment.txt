@@ -1,0 +1,1 @@
+2025-10-18 15:16:11,141 - INFO - Fetching user with invalid ID type: abc

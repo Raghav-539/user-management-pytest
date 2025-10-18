@@ -1,0 +1,1 @@
+[32mINFO    [0m common.loggers:test_create_users.py:29 Creating user with missing email: {'username': 'user4321', 'password': '123456'}

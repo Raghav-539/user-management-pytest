@@ -1,0 +1,1 @@
+[32mINFO    [0m common.loggers:test_get_users.py:39 Fetching user with invalid ID type: abc

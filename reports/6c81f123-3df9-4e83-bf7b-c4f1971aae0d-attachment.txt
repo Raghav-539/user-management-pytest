@@ -1,0 +1,1 @@
+[32mINFO    [0m common.loggers:test_create_users.py:55 Creating user with invalid email: {'username': 'user4312', 'email': 'invalidemail', 'password': '123456'}

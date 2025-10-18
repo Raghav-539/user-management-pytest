@@ -1,0 +1,1 @@
+2025-10-18 15:16:00,178 - INFO - Creating user with: {'username': 'user_5418', 'email': 'user_5418@example.com', 'password': '123456'}

@@ -1,0 +1,2 @@
+2025-10-18 15:16:04,392 - INFO - Creating user fixture: {'username': 'user_673', 'email': 'user_673@example.com', 'password': '123456'}
+2025-10-18 15:16:05,180 - INFO - User created for fixture: {'id': 1, 'username': 'test'}

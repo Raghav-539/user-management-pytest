@@ -1,0 +1,1 @@
+2025-10-18 15:16:01,656 - INFO - Creating user with missing email: {'username': 'user4321', 'password': '123456'}

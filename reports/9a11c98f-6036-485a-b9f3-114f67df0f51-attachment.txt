@@ -1,0 +1,2 @@
+2025-10-18 15:16:11,972 - INFO - Deleting user with ID: 1
+2025-10-18 15:16:12,749 - INFO - Fetching deleted user with ID: 1

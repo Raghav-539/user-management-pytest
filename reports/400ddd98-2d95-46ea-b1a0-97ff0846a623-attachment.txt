@@ -1,0 +1,1 @@
+2025-10-18 15:16:03,573 - INFO - Creating user with invalid email: {'username': 'user4312', 'email': 'invalidemail', 'password': '123456'}

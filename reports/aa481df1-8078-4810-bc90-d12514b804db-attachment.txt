@@ -1,0 +1,2 @@
+[32mINFO    [0m common.loggers:test_get_users.py:10 Fetching user with ID from fixture: 1
+[32mINFO    [0m common.loggers:test_get_users.py:18 User fetched successfully: {'id': 1, 'username': 'test', 'email': 't@x.com'}
